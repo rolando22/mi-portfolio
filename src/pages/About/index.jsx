@@ -10,9 +10,11 @@ export function About() {
             <div ref={node} className="About-container">
                 <h2>Sobre Mí</h2>
                 <p>
-                    Soy Desarrollador Web y Mobile con JavaScript. Tengo más de 2 años de experiencia laboral en los cuáles he
-                    trabajado en varios proyectos analizando requerimientos, participando en el desarrollo de diseños de sistemas,
-                    desarrollando nuevas funcionalidades, refactorizando código e implementando APIs externas.
+                    Desarrollador Full Stack especializado en JavaScript y TypeScript, con más de 4 años de experiencia en el desarrollo
+                    y mantenimiento de aplicaciones web. Trabajo en frontend y backend con tecnologías como React, Vue, Node.js y NestJS,
+                    desde el análisis de requerimientos hasta la implementación de funcionalidades e integración de APIs. Mi experiencia
+                    abarca sistemas de gestión, servicios financieros y plataformas de fidelización, con desarrollo de flujos de autenticación,
+                    procesamiento de datos y generación de reportes.
                 </p>
                 <h3>Datos Personales</h3>
                 <div className="fila">
