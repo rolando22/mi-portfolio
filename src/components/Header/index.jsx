@@ -42,19 +42,21 @@ export function Header() {
                             )}
                         </ul>
                     </div>
-                    <div className={`Header-nav-mobile ${showMenuResponsive ? 'show' : ''}`}>
-                        <ul>
-                            {menu.map(item => 
-                                <li key={item.id}>
-                                    <NavLink 
-                                        to={item.to}
-                                        onClick={handleOnClickShowMenuResponsive}
-                                    >
-                                        {item.text}
-                                    </NavLink>
-                                </li>
-                            )}
-                        </ul>
+                    <div className='Header-nav-mobile-clip' inert={showMenuResponsive ? undefined : ''}>
+                        <div className={`Header-nav-mobile ${showMenuResponsive ? 'show' : ''}`}>
+                            <ul>
+                                {menu.map(item =>
+                                    <li key={item.id}>
+                                        <NavLink
+                                            to={item.to}
+                                            onClick={handleOnClickShowMenuResponsive}
+                                        >
+                                            {item.text}
+                                        </NavLink>
+                                    </li>
+                                )}
+                            </ul>
+                        </div>
                     </div>
                 </nav>
                 <section 
