@@ -1,67 +1,77 @@
 export const skills = [
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Lenguajes', 
-    technologies: ['JavaScript', 'TypeScript'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Lenguajes',
+    technologies: ['JavaScript y TypeScript']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Tecnologías para desarrollo Frontend', 
-    technologies: ['HTML5', 'CSS3', 'React', 'React Router', 'Redux', 'Zustand', 'TanStack Query', 'Angular', 'NextJS', 'Axios', 'SASS', 'Bootstrap', 'TailwindCSS'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Desarrollo asistido por IA',
+    technologies: ['Claude, Codex y OpenCode; uso de agentes, skills, subagentes e integración de herramientas mediante MCP']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Tecnologías para desarrollo Backend', 
-    technologies: ['NodeJS', 'Express', 'JWT', 'Sequelize', 'TypeORM', 'Mongoose', 'Typegoose'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Frontend',
+    technologies: ['React, Vue, Next.js y Angular; HTML5 y CSS3']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Tecnologías Mobile', 
-    technologies: ['React Native', 'Expo'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Estado, navegación y consumo de APIs',
+    technologies: ['Redux, Zustand, Pinia, React Router, TanStack Query y Axios']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Tecnologías Testing', 
-    technologies: ['Jest', 'Vitest', 'React Testing Library'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Estilos e interfaces',
+    technologies: ['Sass, Bootstrap y Tailwind CSS']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'DBA', 
-    technologies: ['MongoDB', 'MySQL', 'PostgreSQL'] 
-  }, 
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Paradigmas', 
-    technologies: ['Programación Funcional', 'Programación Orientada a Objetos'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Backend',
+    technologies: ['Node.js, NestJS y Express']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Patrones de Diseño', 
-    technologies: ['SOLID', 'Singleton', 'Factory', 'Repository'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'Bases de datos',
+    technologies: ['PostgreSQL, MongoDB y MySQL']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Arquitectura', 
-    technologies: ['Clean Architecture'] 
+  {
+    id: crypto.randomUUID(),
+    title: 'ORM y ODM',
+    technologies: ['Sequelize, TypeORM, Mongoose y Typegoose']
   },
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Infraestructura', 
-    technologies: ['AWS', 'GitHub', 'GitLab', 'Firebase', 'Vercel', 'Docker'] 
-  }, 
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Metodologías ágiles', 
-    technologies: ['SCRUM'] 
-  }, 
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Gestores de proyectos', 
-    technologies: ['Jira', 'Trello'] 
-  }, 
-  { 
-    id: crypto.randomUUID(), 
-    title: 'Sistema de control de versiones', 
-    technologies: ['Git'] 
-  }, 
+  {
+    id: crypto.randomUUID(),
+    title: 'Autenticación',
+    technologies: ['Firebase Authentication y JWT']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Desarrollo móvil',
+    technologies: ['React Native y Expo']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Testing',
+    technologies: ['Jest, Vitest y React Testing Library']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Diseño y arquitectura',
+    technologies: ['programación orientada a objetos y funcional; principios SOLID; patrones Repository, Factory y Singleton; Clean Architecture']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Infraestructura y despliegue',
+    technologies: ['AWS, Docker y Vercel']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Repositorios y colaboración',
+    technologies: ['GitHub y GitLab']
+  },
+  {
+    id: crypto.randomUUID(),
+    title: 'Metodologías ágiles',
+    technologies: ['Scrum']
+  },
 ];
