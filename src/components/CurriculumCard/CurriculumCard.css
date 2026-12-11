@@ -1,0 +1,59 @@
+.Curriculum-card {
+    background-color: #1e2326;
+    border-radius: 16px;
+    border-left: 3px solid #1CB698;
+    padding: 24px;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.Curriculum-details {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 24px;
+}
+
+.Curriculum h3 {
+    color: #1CB698;
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.Curriculum p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.Curriculum-metadata {
+    text-align: right;
+}
+
+.Curriculum-dates {
+    color: #1CB698;
+    font-weight: bold;
+}
+
+.Curriculum .Curriculum-description {
+    margin-top: 20px;
+}
+
+@media screen and (max-width:768px) {
+    .Curriculum-details {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .Curriculum-metadata {
+        text-align: left;
+    }
+}
+
+@media screen and (max-width:430px) {
+    .Curriculum-card {
+        padding: 20px 16px;
+    }
+
+    .Curriculum h3 {
+        font-size: 20px;
+    }
+}

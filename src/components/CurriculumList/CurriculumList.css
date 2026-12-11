@@ -1,0 +1,8 @@
+.Curriculum-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    opacity: 0;
+    position: relative;
+    left: -30px;
+}
