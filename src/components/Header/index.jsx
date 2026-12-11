@@ -9,7 +9,7 @@ const menu = [
     { id: crypto.randomUUID(), to: '/', text: 'INICIO' },
     { id: crypto.randomUUID(), to: '/about', text: 'SOBRE MÍ' },
     { id: crypto.randomUUID(), to: '/skills', text: 'HABILIDADES' },
-    // { id: crypto.randomUUID(), to: '/curriculum', text: 'CURRICULUM' },
+    { id: crypto.randomUUID(), to: '/curriculum', text: 'CURRICULUM' },
     { id: crypto.randomUUID(), to: '/portfolio', text: 'PORTAFOLIO' },
     // { id: crypto.randomUUID(), to: '/contacto', text: 'CONTACTO' },
 ];
