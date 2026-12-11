@@ -1,36 +1,32 @@
 .Skills {
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
     background-color: #252A2E;
     color: #fff;
     padding: 50px 20px;
     border-radius: 20px;
 }
 
+.Skills h2 {
+    margin: 0 0 40px;
+}
+
 .Skills-container {
     width: 100%;
-    display: flex;
-    flex-direction: column;
-
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
     opacity: 0;
     position: relative;
     left: -30px;
 }
 
 @media screen and (max-width:768px) {
-
     .Skills-container {
-        padding: 0;
+        grid-template-columns: minmax(0, 1fr);
     }
+}
 
-    .skills .fila{
-        display: block;
-    }
-    .skills .fila .col{
-        width: 100%;
-    }
-    .skills .fila .col .barra-skill{
-        width: 100%;
+@media screen and (max-width:430px) {
+    .Skills {
+        padding: 30px 16px;
     }
 }
